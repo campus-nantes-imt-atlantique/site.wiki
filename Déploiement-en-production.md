@@ -51,3 +51,20 @@ Pour uploader les fichiers sur l'hebergeur, script de déploiement est présent 
 ./deploy.sh
 ```
 
+4. Appliquer les migrations sur la production
+
+Vous devez ensuite appliquer les scripts de migrations créés auparavant mais cette fois-ci sur la production. Pour cela, il faut se connecter en ssh, et se rendre dans le dossier campus-imtatlantique pour effectuer la commande :
+```bash
+php bin/console doctrine:migrations:execute --up <numVersion>  
+```
+
+5. Vider le cache 
+
+La dernière étape est la suppression du cache. Pour que symfony mettre à jour ses fichiers, il faut vider son cache : 
+```
+php bin/console cache:clear
+``` 
+
+6. Mise en garde 
+
+Des commandes ne sont pas disponibles sur le serveur de production. Par exemple les fixtures. Cela est causé par la variable dans .env APP_ENV=PROD. 
