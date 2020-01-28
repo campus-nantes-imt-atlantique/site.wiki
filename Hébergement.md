@@ -1,6 +1,6 @@
 ### L'hébergeur
 
-L'application est hébergée chez [infomaniak](https://www.infomaniak.com/fr). Pour obtenir l'accès à l'hébergeur, merci de contacter l'ancien responsable : [Page de contact](https://github.com/campus-nantes-imt-atlantique/site/wiki/Contact-et-contributeurs)
+L'application est hébergée chez [infomaniak](https://www.infomaniak.com/fr). Pour obtenir l'accès à l'hébergeur, merci de contacter l'ancien responsable : [Page de contact](https://github.com/campus-nantes-imt-atlantique/site/wiki/Contact-et-contributeurs). 
 Actuellement, le compte infomaniak est au nom de l'association sportive de l'IMT. 
 
 
