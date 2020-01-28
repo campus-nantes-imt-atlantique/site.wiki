@@ -2,7 +2,7 @@ L'interface d'administration est disponible à l'adresse : https://campus-imtatl
 
 ## Menus de l'interface d'administration
 
-## Page dynamiques
+## Ajouter une page à la section de mon bureau (Page dynamiques)
 
 ## Poulpe Enchaîné
 
