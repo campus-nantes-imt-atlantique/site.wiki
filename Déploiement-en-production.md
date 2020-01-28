@@ -19,21 +19,35 @@ Vous pouvez ensuite importer ce fichier sql dans votre base de données avec un 
 Vous devez ensuite générer les fichiers de migrations de la base de données.
  
 (OPTIONNEL) Pour cela, supprimer les anciens fichiers de Migrations  : 
-```php bin/console doctrine:migrations:version --delete src/Migrations/Version*```
+```bash
+php bin/console doctrine:migrations:version --delete src/Migrations/Version*
+```
 
 Ensuite, il faut générer les migrations. 
-```php bin/console doctrine:migrations:diff```
+
+```bash
+php bin/console doctrine:migrations:diff
+```
 
 Appliquer les modifications 
-```php bin/console doctrine:migrations:execute --up <numVersion>```
+
+```bash
+php bin/console doctrine:migrations:execute --up <numVersion>
+```
 
 Vous pouvez aussi annuler les modifications avec 
-```php bin/console doctrine:migrations:execute --down <numVersion>```
+
+```bash
+php bin/console doctrine:migrations:execute --down <numVersion>
+```
 
 Il peut arriver que la migration ne se passe pas comme prévu. C'est souvent à cause des données déjà présentes dans la base de données qui sont incompatibles avec les changements que vous voulez effectuer sur les contraintes de la base de données. Dans ce cas, il faut corriger le script de migrations à la main pour réussir à avoir un script de migration qui se déroule bien. Vous pouvez créer votre script dans un logiciel de gestion de base de données puis l'intégrer au script de migration présent dans src/Migrations/Version<dateDeVotreVersion>. 
 
 3. Uploader les nouveaux fichiers sur la production
 
 Pour uploader les fichiers sur l'hebergeur, script de déploiement est présent dans le code de l'application (deploy.sh). Ce script permet de synchroniser vos fichiers locaux avec le site web présent sur la production. 
-```./deploy.sh```
+
+```bash
+./deploy.sh
+```
 
