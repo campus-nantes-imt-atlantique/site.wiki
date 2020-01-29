@@ -10,6 +10,7 @@ Si vous souhaitez ajouter une page dans dans la section de votre site, par exemp
 2. Vous devez vous rendre dans la section Pages dynamiques de l'interface d'administration > Créer Pages Dynamiques.  
 3. Entrez le nom de la page qui apparaitra dans le menu de navigation à gauche (Ex: Le cartel). 
 4. Mettre le contenu de la page. Ici vous pouvez mettre du html, avec des images etc... 
+5. La page créée sera ensuite affichée dans la section que vous aurez selectionné lors de la création. 
 
 ## Poulpe Enchaîné
 
