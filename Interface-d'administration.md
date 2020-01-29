@@ -23,6 +23,16 @@ Si vous souhaitez ajouter une page dans dans la section de votre site, par exemp
 5. Mettre la description de la page qui va s'afficher dans le header bleu du site. 
 5. La page créée sera ensuite affichée dans la section que vous aurez selectionné lors de la création. 
 
+Vous pouvez aussi uploader des images directement sur le serveur du site des bureaux pour les utiliser dans votre code html. Pour cela, il faut : 
+1. Se rendre dans la section Images de l'interface d'administration
+2. Mettre en ligne son image
+3. Cliquer sur sa miniature dans la liste des images
+4. Clique droit -> Voir l'image ( Afficher l'image / Agrandir l'image ). 
+5. Coller l'url de votre navigateur dans votre balise img : 
+```html
+<img src="https://campus-imtatlantique.fr/img/images/<IMAGE_NAME>"/>
+```
+
 ## Poulpe Enchaîné
 
 Documentation pour publier un article du poulpe enchaîné via l'interface d'administration. 
