@@ -4,6 +4,13 @@ L'interface d'administration est disponible à l'adresse : https://campus-imtatl
 
 ## Ajouter une page à la section de mon bureau (Page dynamiques)
 
+Si vous souhaitez ajouter une page dans dans la section de votre site, par exemple dans la section BDS, voici le protocole à suivre : 
+
+1. Vous souhaitez ajouter une page pour donner les informations le tournoi du cartel. 
+2. Vous devez vous rendre dans la section Pages dynamiques de l'interface d'administration > Créer Pages Dynamiques.  
+3. Entrez le nom de la page qui apparaitra dans le menu de navigation à gauche (Ex: Le cartel). 
+4. Mettre le contenu de la page. Ici vous pouvez mettre du html, avec des images etc... 
+
 ## Poulpe Enchaîné
 
 Documentation pour publier un article du poulpe enchaîné via l'interface d'administration. 
