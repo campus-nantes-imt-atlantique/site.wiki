@@ -10,7 +10,7 @@ Les sections du site : BDE, BDS, BDA, JE (Junior Entreprise), PE (Pouple Enchaî
 |--------------|--------------|
 |  section_feature |  Rapide description des fonctionnalités présentes sur la section concernée. Cette description est affichée à l'accueil |
 |  description |  Description de la section du site concernée qui sera affichée dans la première page de votre section |
-| navigation_description | Description plus courte qui sera affichée dans l'entête bleu de votre section |
+| navigation_description | Description plus courte qui sera affichée dans l'entête bleu de toutes les pages de votre section (Sauf les pages dynamiques) |
 
 ## Ajouter une page à la section de mon bureau (Page dynamiques)
 
