@@ -1,6 +1,16 @@
 L'interface d'administration est disponible à l'adresse : https://campus-imtatlantique.fr/admin. 
 
-## Menus de l'interface d'administration
+## Menu Divers 
+
+Vous pouvez dans cette section modifier les différentes chaînes de caractères du site web :
+
+Les sections du site : BDE, BDS, BDA, JE (Junior Entreprise), PE (Pouple Enchaîné).
+
+| content_key  | description  |
+|--------------|--------------|
+|  section_feature |  Rapide description des fonctionnalités présentes sur la section concernée. Cette description est affichée à l'accueil |
+|  description |  Description de la section du site concernée qui sera affichée dans la première page de votre section |
+| navigation_description | Description plus courte qui sera affichée dans le header de votre section |
 
 ## Ajouter une page à la section de mon bureau (Page dynamiques)
 
@@ -10,6 +20,7 @@ Si vous souhaitez ajouter une page dans dans la section de votre site, par exemp
 2. Vous devez vous rendre dans la section Pages dynamiques de l'interface d'administration > Créer Pages Dynamiques.  
 3. Entrez le nom de la page qui apparaitra dans le menu de navigation à gauche (Ex: Le cartel). 
 4. Mettre le contenu de la page. Ici vous pouvez mettre du html, avec des images etc... ( Vous pouvez aussi insérer du style css).
+5. Mettre la description de la page qui va s'afficher dans le header bleu du site. 
 5. La page créée sera ensuite affichée dans la section que vous aurez selectionné lors de la création. 
 
 ## Poulpe Enchaîné
